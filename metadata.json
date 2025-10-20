@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Cloth Style Transformer",
+  "description": "An application that transforms your photos into special artworks using AI. Upload an image, choose a style and mood, and let the AI generate unique, stylized versions of your picture.",
+  "requestFramePermissions": []
+}
